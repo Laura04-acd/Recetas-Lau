@@ -1,0 +1,142 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8bbd0; /* Rosa claro de fondo */
+  color: #6a1b4d; /* Tono de rosa más oscuro para el texto */
+}
+
+/* Header */
+header {
+  background-color: #fce4ec; /* Rosa muy claro para el header */
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-principal {
+  color: #e91e63; /* Rosa fuerte para el título */
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+/* Navegación */
+nav a {
+  display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #880e4f; /* Rosa oscuro para los enlaces */
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #f48fb1; /* Rosa más claro al pasar el ratón */
+}
+
+nav a.activo {
+  background-color: #c2185b; /* Rosa aún más fuerte para la página activa */
+  color: #fff;
+}
+
+/* Contenido principal */
+.contenido-principal {
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+section {
+  background-color: #fce4ec; /* Rosa muy claro para las secciones */
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #e91e63; /* Rosa fuerte para los títulos de las secciones */
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Imágenes */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.imagen-portada {
+  border-radius: 10px;
+}
+
+/* Recetas */
+.lista-recetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.receta {
+  width: 300px;
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #f48fb1; /* Borde rosa claro para las recetas */
+  border-radius: 5px;
+}
+
+.receta h3 {
+  color: #e91e63; /* Rosa fuerte para los títulos de las recetas */
+  margin-bottom: 10px;
+}
+
+/* Sobre mí */
+.sobre-mi {
+  text-align: center;
+}
+
+.sobre-mi img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 20px;
+  display: block;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #880e4f; /* Rosa oscuro para el footer */
+  color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 768px) {
+  .titulo-principal {
+    font-size: 2em;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .lista-recetas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .receta {
+    width: 80%;
+  }
+}
